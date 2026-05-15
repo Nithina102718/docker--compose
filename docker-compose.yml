@@ -1,0 +1,16 @@
+version: '3'
+
+services:
+
+  nginx:
+    image: nginx
+    container_name: n1
+    ports:
+      - "8080:80"
+
+  httpd:
+    image: httpd
+    container_name: h1
+    ports:
+      - "8081:80"     
+
